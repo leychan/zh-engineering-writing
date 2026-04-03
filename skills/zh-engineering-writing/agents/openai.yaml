@@ -1,0 +1,5 @@
+interface:
+  display_name: "ZH Engineering Writing"
+  short_description: "Default engineering writing to simplified Chinese."
+  icon: "translate"
+  theme_color: "#2563EB"
